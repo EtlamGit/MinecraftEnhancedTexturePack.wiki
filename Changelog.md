@@ -36,3 +36,6 @@ Branch 1.12 (GUI only)
 Branch 1.13
  * Mojang updated pack.mcmeta to version 4 starting with version 1.13
 
+Branch 1.15
+ * Mojang updated pack.mcmeta to version 5 starting with version 1.15
+
