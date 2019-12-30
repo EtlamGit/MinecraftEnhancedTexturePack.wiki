@@ -36,9 +36,7 @@ Branch 1.12 (GUI only)
 Branch 1.13
  * Mojang updated pack.mcmeta to version 4 starting with version 1.13
  * several folders got renamed (from plural to singular or simplified): blocks, items, ...
-
-Branch 1.14
- * All textures that contain multiple parts are split into own files
+ * in 1.14 all textures that contain multiple parts are split into own files
 
 Branch 1.15
  * Mojang updated pack.mcmeta to version 5 starting with version 1.15
